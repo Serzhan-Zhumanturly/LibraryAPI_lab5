@@ -1,0 +1,11 @@
+# Python және виртуалды орта
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# VS Code
+.vscode/

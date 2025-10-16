@@ -1,0 +1,2 @@
+write "uvicorn apps.main:apps --reload" in terminal 
+venv acticate
